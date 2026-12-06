@@ -1,2 +1,2 @@
 # Arete-
-Arete̅ is a project to bring autonomous growing and harvesting of plants to people in their own home.
+Arete̅ is a mp3 player that I can play music on and other cool things like that
